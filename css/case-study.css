@@ -335,3 +335,23 @@
     border-color: #87ceeb;
     color: #212121;
 }
+
+/* Inside the portfolio popup (index.html "View project"): hide site chrome */
+.in-popup .custom-nav,
+.in-popup .cs-back,
+.in-popup .cs-pager,
+.in-popup footer {
+    display: none !important;
+}
+
+.in-popup .cs-hero {
+    padding: 50px 0 45px;
+}
+
+.in-popup .cs-section {
+    padding: 45px 0;
+}
+
+.in-popup .cs-tags {
+    margin-top: 0;
+}
