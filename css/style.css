@@ -2187,3 +2187,83 @@ figure.effect-chico:hover p {
 .card-box {
     margin-bottom: 10px;
 }
+/*===========================
+   SERVICES (web design offer)
+=============================*/
+
+.service-card {
+    background-color: #26282b;
+    border: 1px solid #3b3e42;
+    border-radius: 8px;
+    padding: 32px 28px;
+    transition: all 0.3s;
+}
+
+.service-card:hover {
+    border-color: #87ceeb;
+    transform: translateY(-4px);
+}
+
+.service-card > i {
+    font-size: 44px;
+}
+
+.service-card h5 {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.service-list {
+    padding-left: 18px;
+    color: #d6d6dc;
+}
+
+.service-list li {
+    margin-bottom: 6px;
+}
+
+.service-price {
+    font-weight: 700;
+    font-size: 17px;
+    margin-bottom: 0;
+}
+
+.step-num {
+    width: 48px;
+    height: 48px;
+    line-height: 44px;
+    margin: 0 auto;
+    border-radius: 50%;
+    border: 2px solid #87ceeb;
+    color: #87ceeb;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+#quote_form select.form-control {
+    color: #a0a0ac;
+}
+
+#quote_form select.form-control option {
+    background-color: #26282b;
+}
+
+#quote_form .form-control {
+    color: #fbfbfb;
+}
+
+/* Filled call-to-action button (hipster_cards.css greys out plain .btn) */
+.btn.btn-cta {
+    background-color: #87ceeb;
+    border: 2px solid #87ceeb;
+    color: #1f2124;
+    opacity: 1;
+    padding: 13px 30px;
+}
+
+.btn.btn-cta:hover,
+.btn.btn-cta:focus {
+    background-color: #71b7d4;
+    border-color: #71b7d4;
+    color: #1f2124;
+}
