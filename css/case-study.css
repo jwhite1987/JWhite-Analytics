@@ -1,0 +1,357 @@
+/* ==========================================================
+   Case study (project detail) pages
+   Shared by lbc.html, cosm.html, dra.html, ... and website.html
+   ========================================================== */
+
+.case-study {
+    background-color: #f0f3f5;
+    color: #2e3135;
+}
+
+/* Navbar: always solid on these pages, so the dark logo shows */
+.case-study .custom-nav {
+    background-color: #fff !important;
+    box-shadow: 0 1px 8px 3px rgba(0, 0, 0, 0.05);
+    padding: 14px 0;
+}
+
+.case-study .custom-nav .navbar-nav li a {
+    color: #2e3135 !important;
+}
+
+.case-study .custom-nav .navbar-nav li a:hover,
+.case-study .custom-nav .navbar-nav li a.active {
+    color: #87ceeb !important;
+}
+
+.case-study .custom-nav .navbar-toggler {
+    color: #2e3135;
+}
+
+.case-study .logo .logo-light {
+    display: none;
+}
+
+.case-study .logo .logo-dark {
+    display: inline-block;
+}
+
+/* Hero band */
+.cs-hero {
+    background-color: #2e3135;
+    color: #fff;
+    padding: 140px 0 70px;
+}
+
+.cs-back {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 15px;
+    text-decoration: none;
+}
+
+.cs-back:hover {
+    color: #87ceeb;
+}
+
+.cs-tags {
+    margin: 22px 0 10px;
+}
+
+.cs-tag {
+    display: inline-block;
+    border: 1px solid #87ceeb;
+    color: #87ceeb;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    margin: 0 6px 6px 0;
+}
+
+.cs-title {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 40px;
+    color: #fff;
+    margin-bottom: 14px;
+}
+
+.cs-lead {
+    font-size: 18px;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.8);
+    max-width: 760px;
+}
+
+.cs-actions {
+    margin-top: 28px;
+}
+
+.cs-actions .btn {
+    margin: 0 10px 10px 0;
+}
+
+.btn-cs {
+    background-color: #87ceeb;
+    border: 1px solid #87ceeb;
+    color: #212121;
+    font-weight: 600;
+    border-radius: 30px;
+    padding: 10px 24px;
+}
+
+.btn-cs:hover,
+.btn-cs:focus {
+    background-color: #71b7d4;
+    border-color: #71b7d4;
+    color: #212121;
+}
+
+.btn-cs-outline {
+    background-color: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    color: #fff;
+    font-weight: 600;
+    border-radius: 30px;
+    padding: 10px 24px;
+}
+
+.btn-cs-outline:hover,
+.btn-cs-outline:focus {
+    border-color: #87ceeb;
+    color: #87ceeb;
+}
+
+/* Body sections */
+.cs-section {
+    padding: 70px 0;
+}
+
+.cs-section + .cs-section {
+    padding-top: 0;
+}
+
+.cs-heading {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 22px;
+    margin-bottom: 22px;
+}
+
+.cs-heading span {
+    color: #87ceeb;
+}
+
+.cs-overview ul {
+    padding-left: 20px;
+}
+
+.cs-overview li {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+.cs-overview ul ul {
+    margin-top: 8px;
+    list-style-type: square;
+}
+
+.cs-overview ul ul li {
+    margin-bottom: 2px;
+}
+
+.cs-overview a {
+    color: #3a8fb7;
+}
+
+.cs-panel {
+    background-color: #fff;
+    border-radius: 6px;
+    box-shadow: 0 2px 14px rgba(0, 0, 0, 0.06);
+    padding: 26px 28px;
+}
+
+.cs-panel + .cs-panel {
+    margin-top: 24px;
+}
+
+.cs-panel h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #6c757d;
+    margin-bottom: 16px;
+}
+
+.cs-tools {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.cs-tools li {
+    display: inline-block;
+    background-color: #f0f3f5;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 5px 14px;
+    margin: 0 6px 8px 0;
+}
+
+.cs-links a {
+    display: block;
+    color: #3a8fb7;
+    font-weight: 600;
+    margin-bottom: 8px;
+    text-decoration: none;
+}
+
+.cs-links a:hover {
+    color: #2e3135;
+}
+
+/* Gallery */
+.cs-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 18px;
+}
+
+.cs-gallery a {
+    display: block;
+    background-color: #fff;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 2px 14px rgba(0, 0, 0, 0.08);
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.cs-gallery a:hover,
+.cs-gallery a:focus {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.14);
+}
+
+.cs-gallery img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    object-position: top left;
+    display: block;
+}
+
+.cs-gallery-hint {
+    color: #6c757d;
+    font-size: 14px;
+    margin-top: -12px;
+    margin-bottom: 22px;
+}
+
+/* Previous / next project */
+.cs-pager {
+    border-top: 1px solid #dde3e7;
+    padding: 34px 0 60px;
+}
+
+.cs-pager a {
+    color: #2e3135;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.cs-pager a small {
+    display: block;
+    color: #6c757d;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.cs-pager a strong {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.cs-pager a:hover strong {
+    color: #3a8fb7;
+}
+
+@media (max-width: 767px) {
+    .cs-hero {
+        padding: 110px 0 50px;
+    }
+
+    .cs-title {
+        font-size: 30px;
+    }
+
+    .cs-lead {
+        font-size: 16px;
+    }
+
+    .cs-section {
+        padding: 50px 0;
+    }
+
+    .cs-pager .text-end {
+        text-align: left !important;
+        margin-top: 20px;
+    }
+}
+
+/* Portfolio card call-to-action (index.html) */
+.card .card-actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 6px;
+}
+
+.card .card-actions .btn-card {
+    border: 1px solid #fff;
+    border-radius: 30px;
+    color: #fff;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    padding: 7px 16px;
+    background-color: rgba(0, 0, 0, 0.25);
+    transition: all 0.3s;
+}
+
+.card .card-actions .btn-card:hover,
+.card .card-actions .btn-card:focus {
+    background-color: #87ceeb;
+    border-color: #87ceeb;
+    color: #212121;
+}
+
+/* Inside the portfolio popup (index.html "View project"): hide site chrome */
+.in-popup .custom-nav,
+.in-popup .cs-back,
+.in-popup .cs-pager,
+.in-popup footer {
+    display: none !important;
+}
+
+.in-popup .cs-hero {
+    padding: 50px 0 45px;
+}
+
+.in-popup .cs-section {
+    padding: 45px 0;
+}
+
+.in-popup .cs-tags {
+    margin-top: 0;
+}

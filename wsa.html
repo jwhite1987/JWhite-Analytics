@@ -1,178 +1,147 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>JWhite Analytics | Data Analyst & Website Designer</title>
-  <meta name="description" content="J White | Data Analyst" />
-  <meta name="keywords" content="bootstrap 5, premium, cv, personal, Portfolio, multipurpose" />
-  <meta name="author" content="SRBThemes" />
-
-  <!-- <link rel="shortcut icon" href="images/favicon.ico"> -->
-  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
-  <link rel="manifest" href="/site.webmanifest">
-  <!-- Bootstrap Css -->
-  <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css">
-
-  <!-- Materialdesign icons Css -->
-  <link rel="stylesheet" type="text/css" href="css/materialdesignicons.min.css">
-
-  <!-- Owl Carousel -->
-  <link rel="stylesheet" type="text/css" href="css/owl.carousel.min.css">
-
-  <!-- Animate Css -->
-  <link rel="stylesheet" type="text/css" href="css/animate.min.css">
-
-  <!-- Magnific-popup -->
-  <link rel="stylesheet" type="text/css" href="css/magnific-popup.css">
-
-  <!-- Mobirise icons Css -->
-  <link rel="stylesheet" type="text/css" href="css/mobiriseicons.css">
-
-  <!-- Custom Style -->
-  <link rel="stylesheet" type="text/css" href="css/style.css">
-  <link rel="stylesheet" type="text/css" href="css/color/skyblue.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mission to Mars | JWhite Analytics</title>
+    <meta name="description" content="A Flask web app that scrapes NASA and other sources for the latest Mars news, images and facts and shows them on one page." />
+    <meta name="author" content="J White" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Mission to Mars | JWhite Analytics" />
+    <meta property="og:description" content="A Flask web app that scrapes NASA and other sources for the latest Mars news, images and facts and shows them on one page." />
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+    <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="css/materialdesignicons.min.css">
+    <link rel="stylesheet" type="text/css" href="css/glightbox.min.css">
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <link rel="stylesheet" type="text/css" href="css/color/skyblue.css">
+    <link rel="stylesheet" type="text/css" href="css/case-study.css">
+    <script>
+        // Opened from the portfolio popup: hide the site chrome
+        if (window.self !== window.top) document.documentElement.classList.add('in-popup');
+    </script>
 </head>
 
-<body style="background-color: #f0f3f5">
-  <section id="portfolio-details" class="portfolio-details bg-dark">
-    <div class="container overflow-hidden">
-      <div class="portfolio-info2 mb-3 text-center">
-        <h6 style="font-size: 26px; color: #000000;" class="portfolio">
-          Web Scraper App
-          <a href="https://github.com/jwhite1987/Web-Scraper-App" target="_blank" class="link-light"><i class="mdi mdi-github-circle" style="color: #000"></i></a>
-        </h6>
-      </div>
-    </div>
-  </section>
-  <section style="background-color: #f0f3f5; color: #000;">
-    <div class="container overflow-hidden">
-      <div class="row">
-        <div class="col">
-          <div class="portfolio-info">
-            <h5 class="portfolio">Description</h5>
-            <ul style="list-style-type: circle;">
-              <li>The goal of this project is to build a web application that scrapes various websites for data related to the NASA's website for Mars and Mars data and displays the information in a single HTML page.</li>
-              <li>First, begin scraping the <a href="https://mars.nasa.gov/news/" target="_blank" style="color: #c4d6e2;">NASA Mars News Site</a> using Jupyter Notebook, BeautifulSoup, Pandas, and Requests/Splinter and collect the latest News Title and Paragraph Text and assign the text to variables that can be referenced later.</li>
-              <li>Then, visit this <a href="https://data-class-jpl-space.s3.amazonaws.com/JPL_Space/index.html" target="_blank" style="color: #c4d6e2;">url</a> and using splinter to navigate the site and find the image url for the current Featured Mars Image and assign the url string to a variable.</li>
-              <li>Using the same scraping libraries, visit the Mars Facts webpage <a href="https://space-facts.com/mars/" target="_blank" style="color: #c4d6e2;">here</a> and use Pandas to scrape the table containing facts about the planet including Diameter, Mass, and other relevant data. Then, visit the USGS Astrogeology site <a href="https://astrogeology.usgs.gov/search/results?q=hemisphere+enhanced&k1=target&v1=Mars" target="_blank" style="color: #c4d6e2;">here</a> to obtain high resolution images for each of Mar's hemispheres.</li>
-              <li>Finally, using MongoDB and Flask, build an HTML page that displays all of the information that was scraped/gathered from the URLs previously listed.</li>
-            </ul>
-          </div>
-        </div>
-        <div class="col">
-          <div class="portfolio-info mb-3">
-            <h5 class="portfolio">Languages & Technologies</h5>
-            <ul style="list-style-type: circle;">
-              <li>Python</li>
-              <li>Jupyter Notebook</li>
-              <li>BeautifulSoup</li>
-              <li>Pandas</li>
-              <li>Requests/Splinter</li>
-              <li>MongoDB</li>
-              <li>Flask</li>
-              <li>HTML</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </div>
-    </div>
-    </div>
-    </div>
-    </div>
-  </section>
-
-  <section class="bg-dark">
-    <div class="container overflow-hidden">
-      <div class="portfolio-info2">
-        <div class="row gy-4 justify-content-center">
-          <div style="color: #000">
-            <div class="portfolio-info mb-2">
-              <h6 class="portfolio">Screenshots</h6>
-
+<body class="case-study">
+    <!-- Start Navbar -->
+    <nav class="navbar navbar-expand-lg custom-nav navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand pt-0 logo" href="index.html">
+                <img src="images/logo-white.png" alt="JWhite Analytics" class="img-fluid logo-light">
+                <img src="images/logo-dark.png" alt="JWhite Analytics" class="img-fluid logo-dark">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="mdi mdi-menu"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#skills">Skill Set</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="index.html#portfolio">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#contact">Contact</a></li>
+                </ul>
             </div>
-          </div>
         </div>
-      </div>
-  </section>
-  <section style="background-color: #f0f3f5; color: #000;">
-    <div class="container overflow-hidden">
-      <div class="portfolio-info2 mb-3 mt-3">
-        <div class="row gy-4 justify-content-center">
-          <div class="mb-3" style="color: #000">
-            <div class="portfolio-info mb-3">
-              <div class="grid2 mb-4" data-masonry='{ "columnWidth": 10 }'>
-                <div class="grid-sizer"></div>
-                <div class="grid-item2">
-                  <img src="images/portfolio/wsa/screenshot1.png" class="grid-item--width2">
+    </nav>
+    <!-- End Navbar -->
+
+    <main>
+        <header class="cs-hero">
+            <div class="container">
+                <a href="index.html#portfolio" class="cs-back"><i class="mdi mdi-arrow-left me-1"></i>Back to portfolio</a>
+                <div class="cs-tags"><span class="cs-tag">Web Scraping</span></div>
+                <h1 class="cs-title">Mission to Mars</h1>
+                <p class="cs-lead">A Flask web app that scrapes NASA and other sources for the latest Mars news, images and facts and shows them on one page.</p>
+                <div class="cs-actions">
+                    <a href="https://github.com/jwhite1987/Web-Scraper-App" class="btn btn-cs-outline" target="_blank" rel="noopener"><i class="mdi mdi-github-circle me-1"></i>View the code on GitHub</a>
                 </div>
-                <div class="grid-item2">
-                  <img src="images/portfolio/wsa/screenshot2.png" class="grid-item--width2">
-                </div>
-                <div class="grid-item2">
-                  <img src="images/portfolio/wsa/screenshot3.png" class="grid-item--width2">
-                </div>
-                <div class="grid-item2">
-                  <img src="images/portfolio/wsa/screenshot4.png" class="grid-item--width2">
-                </div>
-                <div class="grid-item2">
-                  <img src="images/portfolio/wsa/screenshot5.png" class="grid-item--width2">
-                </div>
-              </div>
             </div>
+        </header>
+
+        <section class="cs-section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 cs-overview">
+                        <h2 class="cs-heading">Project <span>overview</span></h2>
+                        <ul>
+                            <li>The goal of this project is to build a web application that scrapes various websites for data related to the NASA's website for Mars and Mars data and displays the information in a single HTML page.</li>
+<li>First, begin scraping the <a href="https://mars.nasa.gov/news/" rel="noopener" target="_blank">NASA Mars News Site</a> using Jupyter Notebook, BeautifulSoup, Pandas, and Requests/Splinter and collect the latest News Title and Paragraph Text and assign the text to variables that can be referenced later.</li>
+<li>Then, visit this <a href="https://data-class-jpl-space.s3.amazonaws.com/JPL_Space/index.html" rel="noopener" target="_blank">url</a> and using splinter to navigate the site and find the image url for the current Featured Mars Image and assign the url string to a variable.</li>
+<li>Using the same scraping libraries, visit the Mars Facts webpage <a href="https://space-facts.com/mars/" rel="noopener" target="_blank">here</a> and use Pandas to scrape the table containing facts about the planet including Diameter, Mass, and other relevant data. Then, visit the USGS Astrogeology site <a href="https://astrogeology.usgs.gov/search/results?q=hemisphere+enhanced&amp;k1=target&amp;v1=Mars" rel="noopener" target="_blank">here</a> to obtain high resolution images for each of Mar's hemispheres.</li>
+<li>Finally, using MongoDB and Flask, build an HTML page that displays all of the information that was scraped/gathered from the URLs previously listed.</li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-4 mt-4 mt-lg-0">
+                        <div class="cs-panel">
+                            <h3>Languages &amp; tools</h3>
+                            <ul class="cs-tools"><li>Python</li><li>Jupyter Notebook</li><li>BeautifulSoup</li><li>Pandas</li><li>Requests/Splinter</li><li>MongoDB</li><li>Flask</li><li>HTML</li></ul>
+                        </div>
+                        <div class="cs-panel cs-links">
+                            <h3>Links</h3>
+                            <a href="https://github.com/jwhite1987/Web-Scraper-App" target="_blank" rel="noopener"><i class="mdi mdi-github-circle me-1"></i>Source code on GitHub</a>
+                        </div>
+                    </div>
+                </div>
             </div>
-          </div>
+        </section>
+
+        <section class="cs-section">
+            <div class="container">
+                <h2 class="cs-heading">Screenshots</h2>
+                <p class="cs-gallery-hint">Click any image to see it full size.</p>
+                <div class="cs-gallery">
+                <a href="images/portfolio/wsa/screenshot1.png" class="glightbox" data-gallery="wsa" aria-label="Open image 1 of 5"><img src="images/portfolio/wsa/screenshot1.png" alt="Mission to Mars, image 1" loading="lazy"></a>
+                <a href="images/portfolio/wsa/screenshot2.png" class="glightbox" data-gallery="wsa" aria-label="Open image 2 of 5"><img src="images/portfolio/wsa/screenshot2.png" alt="Mission to Mars, image 2" loading="lazy"></a>
+                <a href="images/portfolio/wsa/screenshot3.png" class="glightbox" data-gallery="wsa" aria-label="Open image 3 of 5"><img src="images/portfolio/wsa/screenshot3.png" alt="Mission to Mars, image 3" loading="lazy"></a>
+                <a href="images/portfolio/wsa/screenshot4.png" class="glightbox" data-gallery="wsa" aria-label="Open image 4 of 5"><img src="images/portfolio/wsa/screenshot4.png" alt="Mission to Mars, image 4" loading="lazy"></a>
+                <a href="images/portfolio/wsa/screenshot5.png" class="glightbox" data-gallery="wsa" aria-label="Open image 5 of 5"><img src="images/portfolio/wsa/screenshot5.png" alt="Mission to Mars, image 5" loading="lazy"></a>
+                </div>
+            </div>
+        </section>
+
+        <nav class="cs-pager" aria-label="More projects">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6">
+                        <a href="chargedup.html"><small><i class="mdi mdi-arrow-left"></i> Previous project</small><strong>Charged Up</strong></a>
+                    </div>
+                    <div class="col-md-6 text-end">
+                        <a href="ufo.html"><small>Next project <i class="mdi mdi-arrow-right"></i></small><strong>UFO Sightings</strong></a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </main>
+
+    <!--START FOOTER-->
+    <footer class="footer2 bg-light">
+        <div class="container">
+            <div class="row justify-content-center text-center">
+                <div class="col-md-12">
+                    <div class="text-center text-white footer2-alt">
+                        <div class="mb-4">
+                            <a href="index.html#contact" class="btn btn-outline-custom btn-round">Get in touch</a>
+                        </div>
+                        <ul class="list-unstyled list-inline mb-0">
+                            <li class="list-inline-item"><a href="https://github.com/jwhite1987?tab=stars" target="_blank" rel="noopener" aria-label="GitHub"><i class="mdi mdi-github-circle"></i></a></li>
+                            <li class="list-inline-item"><a href="https://www.linkedin.com/in/jwhite1987/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="mdi mdi-linkedin"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
         </div>
-      </div>
-    </div>
-  </section>
+    </footer>
+    <!--END FOOTER-->
 
-  <!--All Javascript -->
-  <script src="js/bootstrap.bundle.min.js"></script>
-  <script src="js/jquery.min.js"></script>
-  <script src="js/masonry.pkgd.js"></script>
-
-  <!-- Text Rotate -->
-  <script src="js/jquery.simple-text-rotator.js"></script>
-
-
-  <!-- Particles Js -->
-  <!-- <script src="js/particles.js"></script>
-  <script src="js/particles.app.js"></script> -->
-
-  <!-- Contact Js -->
-  <script src="js/contact.js"></script>
-
-  <!-- Text Type -->
-  <script src="js/typed.js"></script>
-
-  <!-- Owl Carousel -->
-  <script src="js/owl.carousel.min.js"></script>
-
-  <!-- Wavify JS -->
-  <script src="js/wavify.js"></script>
-  <script src="js/TweenMax.min.js"></script>
-
-  <!-- jQuery Wavify JS -->
-  <script src="js/jquery.wavify.js"></script>
-
-  <!-- Work Filter -->
-  <script src="js/isotope.js"></script>
-
-  <!-- Magnific Popup Js -->
-  <script src="js/jquery.magnific-popup.min.js"></script>
-
-  <script src="js/glightbox.min.js"></script>
-
-  <script src="https://cdn.jsdelivr.net/gh/mcstudios/glightbox/dist/js/glightbox.min.js"></script>
-
-  <!-- Custom Js -->
-  <script src="js/custom.js"></script>
-
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/glightbox.min.js"></script>
+    <script>
+        GLightbox({ selector: '.glightbox' });
+    </script>
 </body>
 
 </html>
