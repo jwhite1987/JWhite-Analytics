@@ -24,5 +24,5 @@
 ## Links
 - [JWhiteAnalytics.com](https://jwhiteanalytics.com)
 - [LinkedIn](https://www.linkedin.com/in/jwhite1987)
-- [Full Resume](https://jwhiteanalytics.com/JWhite%20DataAnalyst.pdf)
+- [Full Resume](https://jwhiteanalytics.com/J-White-Data-Analyst.pdf)
 - [GitLab](https://gitlab.com/jimmywhite1987)
